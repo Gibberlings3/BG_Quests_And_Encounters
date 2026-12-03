@@ -55,7 +55,7 @@ IF
 	Dead("Brage")
 	PartyHasItem("c#q13swd")
 	PartyHasItem("c#q13le2")
-	GlobalLT("C#BE_JournalEntries","MYAREA",0)
+	Global("C#BE_JournalEntries","MYAREA",0)
 THEN
   RESPONSE #100
 		SetGlobal("C#BE_JournalEntries","MYAREA",1)
@@ -69,7 +69,7 @@ IF
 	Dead("Brage")
 	PartyHasItem("c#q13swd")
 	PartyHasItem("c#q13le2")
-	GlobalLT("C#BE_JournalEntries","MYAREA",0)
+	Global("C#BE_JournalEntries","MYAREA",0)
 THEN
   RESPONSE #100
 		SetGlobal("C#BE_JournalEntries","MYAREA",1)

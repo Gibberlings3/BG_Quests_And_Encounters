@@ -305,7 +305,18 @@ PartyHasItem("%tutu_var%SW2H11")
 PartyHasItem("%tutu_var%SW2H20")
 PartyHasItem("c#q13swd")~ + @54 + other_sword
 ++ @55 + 0
-++ @151 DO ~SetGlobal("C#Q13_BragesSwordQuest","GLOBAL",55)~ + stop_quest
+++ @151 DO ~SetGlobal("C#Q13_BragesSwordQuest","GLOBAL",55)
+EraseJournalEntry(@1000)
+EraseJournalEntry(@1001)
+EraseJournalEntry(@1002)
+EraseJournalEntry(@1003)
+EraseJournalEntry(@1004)
+EraseJournalEntry(@1005)
+EraseJournalEntry(@1013)
+EraseJournalEntry(@1015)
+EraseJournalEntry(@1022)
+EraseJournalEntry(@1023)
+EraseJournalEntry(@1024)~ + stop_quest
 END
 
 IF ~~ THEN stop_quest
@@ -771,6 +782,12 @@ SetGlobal("C#Q13_BragesSwordQuest","GLOBAL",7)
 AddexperienceParty(1000)
 
 EraseJournalEntry(@1001)
+EraseJournalEntry(@1000)
+EraseJournalEntry(@1002)
+EraseJournalEntry(@1003)
+EraseJournalEntry(@1013)
+EraseJournalEntry(@1015)
+
 EraseJournalEntry(@1007)
 
 ActionOverride("Brage",DestroySelf()) ActionOverride("c#q13oub",DestroySelf()) 
